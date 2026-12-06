@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T14:50:18.188280+00:00",
-  "total_candidates": 1016,
-  "alive": 489,
-  "dead": 527,
+  "generated_at": "2026-12-06T14:49:17.707334+00:00",
+  "total_candidates": 1017,
+  "alive": 483,
+  "dead": 534,
   "match_tv_candidates": {
     "http://stream.mcquack.net/163/index.m3u8": {
       "alive": false,
@@ -29,30 +29,30 @@
       "reason": "status 404",
       "name": "Match! Strana (576p)"
     },
-    "http://stream.mcquack.net/143/index.m3u8": {
-      "alive": false,
-      "reason": "status 403",
-      "name": "Match! Strana (576p)"
-    },
     "http://stream.mcquack.net/169/index.m3u8": {
       "alive": false,
       "reason": "status 403",
       "name": "Match! Ultra (720p)"
+    },
+    "http://stream.mcquack.net/143/index.m3u8": {
+      "alive": false,
+      "reason": "status 403",
+      "name": "Match! Strana (576p)"
     },
     "http://45.132.87.69:8080/match/index.m3u8": {
       "alive": true,
       "reason": "HEAD 200",
       "name": "Match! Ultra (576p)"
     },
-    "http://s7.merlive.am/matchpremier/index.m3u8": {
-      "alive": false,
-      "reason": "status 403",
-      "name": "Match! Premier (576p)"
-    },
     "http://31.148.5.241/kanal_3/index.m3u8": {
       "alive": true,
       "reason": "HEAD 200",
       "name": "Match! Ultra (1080p)"
+    },
+    "http://s7.merlive.am/matchpremier/index.m3u8": {
+      "alive": false,
+      "reason": "status 403",
+      "name": "Match! Premier (576p)"
     },
     "http://s7.merlive.am/matchstrana/index.m3u8": {
       "alive": false,
@@ -76,7 +76,7 @@
     },
     "http://flussonic.linkintel.ru/match/index.m3u8": {
       "alive": false,
-      "reason": "HTTPConnectionPool(host='flussonic.linkintel.ru', port=80): Max retries exceeded with url: /match/index.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='flussonic.linkintel.ru', port=80) at 0x77f8e4705af0>, 'Connection to flussonic.linkintel.ru timed out. (connect timeout=8)'))",
+      "reason": "HTTPConnectionPool(host='flussonic.linkintel.ru', port=80): Max retries exceeded with url: /match/index.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='flussonic.linkintel.ru', port=80) at 0x7e0500ae87d0>, 'Connection to flussonic.linkintel.ru timed out. (connect timeout=8)'))",
       "name": "Match! Ultra (576p)"
     }
   }

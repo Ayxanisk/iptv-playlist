@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T21:12:08.304076+00:00",
+  "generated_at": "2026-12-13T20:32:14.568287+00:00",
   "total_candidates": 710,
-  "alive": 355,
-  "dead": 355,
+  "alive": 388,
+  "dead": 322,
   "match_tv_candidates": {
     "http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8": {
       "alive": true,
@@ -19,29 +19,29 @@
       "reason": "HEAD 200",
       "name": "Match! Ultra (576p)"
     },
-    "https://fs.uplink.kz/match/mono.m3u8?token=onlinetv": {
+    "https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv": {
       "alive": false,
       "reason": "status 403",
-      "name": "Match! Ultra (576p)"
+      "name": "Match! Planeta (576p)"
     },
     "http://tv.tuva.ru/machtv/index.m3u8": {
       "alive": true,
       "reason": "HEAD 200",
       "name": "Match! Ultra (576p)"
     },
-    "https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv": {
+    "https://fs.uplink.kz/match/mono.m3u8?token=onlinetv": {
       "alive": false,
       "reason": "status 403",
-      "name": "Match! Planeta (576p)"
+      "name": "Match! Ultra (576p)"
     },
     "http://31.148.5.241/kanal_3/index.m3u8": {
       "alive": false,
-      "reason": "HTTPConnectionPool(host='31.148.5.241', port=80): Max retries exceeded with url: /kanal_3/index.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='31.148.5.241', port=80) at 0x7392e0d49df0>, 'Connection to 31.148.5.241 timed out. (connect timeout=8)'))",
+      "reason": "HTTPConnectionPool(host='31.148.5.241', port=80): Max retries exceeded with url: /kanal_3/index.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='31.148.5.241', port=80) at 0x73719cff6000>, 'Connection to 31.148.5.241 timed out. (connect timeout=8)'))",
       "name": "Match! Ultra (1080p)"
     },
     "http://flussonic.linkintel.ru/match/index.m3u8": {
       "alive": false,
-      "reason": "HTTPConnectionPool(host='flussonic.linkintel.ru', port=80): Max retries exceeded with url: /match/index.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='flussonic.linkintel.ru', port=80) at 0x7392e0d649e0>, 'Connection to flussonic.linkintel.ru timed out. (connect timeout=8)'))",
+      "reason": "HTTPConnectionPool(host='flussonic.linkintel.ru', port=80): Max retries exceeded with url: /match/index.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='flussonic.linkintel.ru', port=80) at 0x73719cff7ec0>, 'Connection to flussonic.linkintel.ru timed out. (connect timeout=8)'))",
       "name": "Match! Ultra (576p)"
     }
   }

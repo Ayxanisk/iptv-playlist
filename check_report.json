@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T13:36:30.170912+00:00",
-  "total_candidates": 560,
-  "alive": 387,
-  "dead": 173,
+  "generated_at": "2027-01-01T14:04:50.051832+00:00",
+  "total_candidates": 561,
+  "alive": 390,
+  "dead": 171,
   "match_tv_candidates": {
     "http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8": {
       "alive": true,
